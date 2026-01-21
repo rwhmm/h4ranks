@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>H4 GAMES Store</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f0f0f;
+      color: #ffffff;
+    }
+    header {
+      position: relative;
+      height: 380px;
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('ChatGPT Image Jan 21, 2026 at 04_38_08 PM.png');
+      background-size: cover;
+      background-position: center;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+    }
+    .user-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #1a1a1a;
+      padding: 10px 14px;
+      border-radius: 8px;
+    }
+    .avatar {
+      width: 40px;
+      height: 40px;
+      background: url('MINECRAFT_HEAD_HERE');
+      background-size: cover;
+      border-radius: 6px;
+    }
+    .logo {
+      text-align: center;
+      margin-top: 60px;
+    }
+    .logo img {
+      height: 90px;
+    }
+    .logo h1 {
+      margin: 10px 0 0;
+      font-size: 48px;
+      color: #ff3b3b;
+    }
+    section {
+      padding: 50px 60px;
+    }
+    h2 {
+      color: #ff3b3b;
+      margin-bottom: 20px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1b1b1b;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #ffd369;
+    }
+    .price {
+      font-size: 22px;
+      margin: 10px 0;
+      color: #00ffae;
+    }
+    .buy {
+      margin-top: 15px;
+      display: inline-block;
+      padding: 10px 18px;
+      background: #ff3b3b;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0b0b0b;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="user-box">
+      <div class="avatar"></div>
+      <div>
+        <div id="username">Guest</div>
+        <small>Login to sync</small>
+      </div>
+    </div>
+    <div>🛒 Cart</div>
+  </div>
+
+  <div class="logo">
+    <img src="LOGO_IMAGE_HERE" alt="H4 GAMES Logo" />
+    <h1>H4 GAMES</h1>
+  </div>
+</header>
+
+<section>
+  <h2>🏷 Ranks</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>🦅 Hawk</h3>
+      <p>• 500 Coins<br>• Colored Chat</p>
+      <div class="price">PRICE_HERE</div>
+      <a class="buy" href="#">Buy Hawk</a>
+    </div>
+    <div class="card">
+      <h3>🐐 Goat</h3>
+      <p>• 1000 Coins<br>• Custom Chat Color</p>
+      <div class="price">PRICE_HERE</div>
+      <a class="buy" href="#">Buy Goat</a>
+    </div>
+    <div class="card">
+      <h3>🔥 Immortal</h3>
+      <p>• 1500 Coins<br>• Custom Name Tag</p>
+      <div class="price">PRICE_HERE</div>
+      <a class="buy" href="#">Buy Immortal</a>
+    </div>
+    <div class="card">
+      <h3>💎 Donator</h3>
+      <p>• All Tags Access<br>• All Chat Colors</p>
+      <div class="price">PRICE_HERE</div>
+      <a class="buy" href="#">Buy Donator</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>🪙 Coins Shop</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>500 Coins</h3>
+      <div class="price">PRICE_HERE</div>
+      <a class="buy" href="#">Buy</a>
+    </div>
+    <div class="card">
+      <h3>1000 Coins</h3>
+      <div class="price">PRICE_HERE</div>
+      <a class="buy" href="#">Buy</a>
+    </div>
+    <div class="card">
+      <h3>2000 Coins</h3>
+      <div class="price">PRICE_HERE</div>
+      <a class="buy" href="#">Buy</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 H4 GAMES • Minecraft Store
+</footer>
+
+</body>
+</html>
